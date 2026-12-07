@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-07T14:36:08.321939",
+  "dataset": "data/normal.json",
+  "event_count": 186,
+  "alert_count": 0,
+  "summary": {
+    "total": 0,
+    "by_status": {
+      "NEW": 0,
+      "IN_PROGRESS": 0,
+      "ESCALATED": 0,
+      "RESOLVED_TRUE_POSITIVE": 0,
+      "CLOSED_FALSE_POSITIVE": 0
+    },
+    "by_severity": {},
+    "by_sector": {},
+    "by_rule": {},
+    "open": 0
+  },
+  "alerts": []
+}

@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-07T14:36:08.794196",
+  "dataset": "data/mixed.json",
+  "event_count": 243,
+  "alert_count": 4,
+  "summary": {
+    "total": 4,
+    "by_status": {
+      "NEW": 4,
+      "IN_PROGRESS": 0,
+      "ESCALATED": 0,
+      "RESOLVED_TRUE_POSITIVE": 0,
+      "CLOSED_FALSE_POSITIVE": 0
+    },
+    "by_severity": {
+      "Critical": 1,
+      "High": 3
+    },
+    "by_sector": {
+      "finance": 3,
+      "healthcare": 1
+    },
+    "by_rule": {
+      "CRED-STUFF": 1,
+      "PHI-SNOOP": 1,
+      "CARD-FRAUD": 2
+    },
+    "open": 4
+  },
+  "alerts": [
+    {
+      "alert_id": "CRED-STUFF-203.0.113.77-004",
+      "rule_id": "CRED-STUFF",
+      "rule_name": "Credential Stuffing",
+      "severity": "Critical",
+      "sector": "finance",
+      "timestamp": "2026-12-07T14:00:00",
+      "entity": "203.0.113.77",
+      "summary": "20 failed logins from 203.0.113.77 across 12 accounts in 5 minutes; followed by a successful login.",
+      "mitre_technique": "T1110.004",
+      "evidence": [
+        "AUTH-00168",
+        "AUTH-00169",
+        "AUTH-00170",
+        "AUTH-00171",
+        "AUTH-00172",
+        "AUTH-00173",
+        "AUTH-00174",
+        "AUTH-00175",
+        "AUTH-00176",
+        "AUTH-00177",
+        "AUTH-00178",
+        "AUTH-00179",
+        "AUTH-00180",
+        "AUTH-00181",
+        "AUTH-00182",
+        "AUTH-00183",
+        "AUTH-00184",
+        "AUTH-00185",
+        "AUTH-00186",
+        "AUTH-00187",
+        "AUTH-00189"
+      ],
+      "status": "NEW",
+      "disposition": "",
+      "assignee": "",
+      "case_id": ""
+    },
+    {
+      "alert_id": "PHI-SNOOP-nurse.jones-001",
+      "rule_id": "PHI-SNOOP",
+      "rule_name": "Unusual Access to Patient Records",
+      "severity": "High",
+      "sector": "healthcare",
+      "timestamp": "2026-12-07T10:00:00",
+      "entity": "nurse.jones",
+      "summary": "nurse.jones accessed 25 distinct patient records in 1 hour (home unit Radiology); possible PHI snooping.",
+      "mitre_technique": "T1078 / T1213",
+      "evidence": [
+        "EHR-00043",
+        "EHR-00044",
+        "EHR-00045",
+        "EHR-00046",
+        "EHR-00047",
+        "EHR-00049",
+        "EHR-00050",
+        "EHR-00051",
+        "EHR-00052",
+        "EHR-00054",
+        "EHR-00055",
+        "EHR-00056",
+        "EHR-00060",
+        "EHR-00061",
+        "EHR-00062",
+        "EHR-00064",
+        "EHR-00066",
+        "EHR-00067",
+        "EHR-00068",
+        "EHR-00069",
+        "EHR-00073",
+        "EHR-00077",
+        "EHR-00078",
+        "EHR-00080",
+        "EHR-00081"
+      ],
+      "status": "NEW",
+      "disposition": "",
+      "assignee": "",
+      "case_id": ""
+    },
+    {
+      "alert_id": "CARD-FRAUD-card_****1111-003",
+      "rule_id": "CARD-FRAUD",
+      "rule_name": "Payment Card Fraud Pattern",
+      "severity": "High",
+      "sector": "finance",
+      "timestamp": "2026-12-07T12:51:00",
+      "entity": "card ****1111",
+      "summary": "3 transactions over $1,000 on card ****1111 in 1 hour (total $8,118.92).",
+      "mitre_technique": "Fraud pattern (no direct ATT&CK technique)",
+      "evidence": [
+        "PAY-00146",
+        "PAY-00150",
+        "PAY-00154"
+      ],
+      "status": "NEW",
+      "disposition": "",
+      "assignee": "",
+      "case_id": ""
+    },
+    {
+      "alert_id": "CARD-FRAUD-card_****1111-002",
+      "rule_id": "CARD-FRAUD",
+      "rule_name": "Payment Card Fraud Pattern",
+      "severity": "High",
+      "sector": "finance",
+      "timestamp": "2026-12-07T13:00:00",
+      "entity": "card ****1111",
+      "summary": "8 small authorisations (< $5) on card ****1111 in 10 minutes \u2014 card testing.",
+      "mitre_technique": "Fraud pattern (no direct ATT&CK technique)",
+      "evidence": [
+        "PAY-00133",
+        "PAY-00134",
+        "PAY-00135",
+        "PAY-00136",
+        "PAY-00137",
+        "PAY-00138",
+        "PAY-00140",
+        "PAY-00143"
+      ],
+      "status": "NEW",
+      "disposition": "",
+      "assignee": "",
+      "case_id": ""
+    }
+  ]
+}
