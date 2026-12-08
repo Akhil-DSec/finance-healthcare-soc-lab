@@ -114,3 +114,7 @@ The architecture diagram and charts are generated from real runs
 screenshot** in this repo: the build machine is headless, so the
 screenshot has to be taken on a real machine — see
 [docs/INSTALLATION.md](docs/INSTALLATION.md#dashboard-screenshot).
+
+## Contact
+
+Questions or opportunities: akhil.cyg@gmail.com
