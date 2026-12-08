@@ -46,17 +46,27 @@ st.caption("Synthetic data only — no real patients, accounts, card "
 
 
 @st.cache_resource
-def _load_db(dataset: str):
+def _seed_db(dataset: str) -> None:
+    """Seed the database once per dataset.
+
+    The connection is deliberately NOT cached or returned: Streamlit may
+    run each rerun on a different thread, and a sqlite3 connection can
+    only be used in the thread that created it. Sharing the cached
+    connection across reruns crashed page switches with
+    sqlite3.ProgrammingError. Every rerun opens its own short-lived
+    connection instead (see below).
+    """
     conn = connect(DB_PATH)
     events = generate_dataset(dataset)
     alerts = run_all_rules(events)
     store_events(conn, events)
     store_alerts(conn, alerts)
-    return conn
+    conn.close()
 
 
 dataset = st.sidebar.selectbox("Dataset", DATASETS, index=0)
-conn = _load_db(dataset)
+_seed_db(dataset)
+conn = connect(DB_PATH)
 events = load_events(conn)
 alerts = load_alerts(conn)
 cases = load_cases(conn)
