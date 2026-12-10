@@ -28,5 +28,5 @@
 - Wrote all docs: README, ARCHITECTURE, INSTALLATION, TECHNICAL,
   TEST_CASES, TEST_RESULTS (real outputs), LIMITATIONS, FUTURE,
   OWNERSHIP, INTERVIEW_PREP, RESUME, LINKEDIN, 6 playbooks.
-- Local git repo initialised, author Akhil-Bade <badeakhil.k@gmail.com>.
+- Local git repo initialised, author Akhil Reddy Bade <badeakhil.k@gmail.com>.
   Not pushed to GitHub (parent handles that).
